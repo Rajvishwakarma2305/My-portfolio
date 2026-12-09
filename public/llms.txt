@@ -1,0 +1,63 @@
+# Raj Vishwakarma — Portfolio & Career Profile
+
+> B.Sc. Information Technology Student (1st Year, DG Ruparel College, Mumbai, 2026–2029) | Aspiring Python Developer | Community Builder
+
+- **Location:** Vikhroli (West), Mumbai, Maharashtra, India
+- **Email:** rajvishwakarma2305@gmail.com
+- **LinkedIn:** https://www.linkedin.com/in/raj-vishwakarma-03811142a
+- **GitHub:** https://github.com/Rajvishwakarma2305
+- **Full AI Markdown:** [/ai.md](/ai.md)
+
+## Overview
+Raj Vishwakarma is a first-year B.Sc. Information Technology student at DG Ruparel College of Arts, Science and Commerce, Mumbai (2026–2029). He learns by building practical projects, leading the Campus Coders student community, sketching, and practicing Taekwondo (District-level Taekwondo silver medal, 2025).
+
+## Chapter 01 — Curious by Nature, Builder at Heart
+- Energetic, friendly, curious builder who enjoys interacting with people, sharing ideas, experimenting with creative projects, and learning by building rather than theory alone.
+- **Languages:** Hindi (Fluent), English (Intermediate), Marathi (Intermediate).
+- **Outside Code:** Drawing and sketching; martial arts and Taekwondo (District-level Taekwondo silver medal, 2025).
+- **Education:**
+  - B.Sc. Information Technology, DG Ruparel College of Arts, Science and Commerce, Mumbai (2026–2029) — currently in first year.
+  - HSC: 65.50%, SM Shetty Junior College (2025–2026).
+  - SSC: 83%.
+  - Relevant coursework: C Programming, DBMS, Combinational and Sequential Design.
+
+## Chapter 02 — Things Built & Tinkered With
+1. **Urbanora — Smart City Planning Platform**
+   - Built the website analyzing urban conditions, generating a Smart Score, and highlighting urban problems and solutions.
+   - Built with Google Gemini while new to frontend development; still learning to understand the generated code.
+   - Demo: https://urbanora.ai.studio
+   - GitHub: https://github.com/Rajvishwakarma2305/URBANORA
+
+2. **Vitalis — Hospital Management System**
+   - Application for adding, removing, and viewing patient records.
+   - Personally wrote the original backend in Python while learning the language; used ChatGPT for help connecting to MySQL; converted backend to TypeScript during online publishing with Gemini.
+   - Demo: https://vitalis-hospital-dummy-9838.ai.studio
+   - GitHub: https://github.com/Rajvishwakarma2305/Vitalis_Hospital_management_records
+
+3. **Lost & Found — Collaborative Campus Platform**
+   - Built in a team of ~5–6 students; contributed frontend development using HTML and CSS and personally handled the Inventory page.
+   - Built as a local working prototype (not publicly deployed).
+   - GitHub: https://github.com/Rajvishwakarma2305/Lost-and-Found
+
+4. **QuickPlay Arcade**
+   - Small arcade project featuring a reaction game and Rock-Paper-Scissors built while exploring OpenAI Codex; published live earlier.
+   - Post: https://lnkd.in/p/d6dhrvpY
+
+5. **Hotel Order Management Workflow (n8n)**
+   - Built on the third day of learning n8n with ChatGPT guidance.
+   - Collects customer names, contact details, addresses, and order info; stores data in Google Sheets; checks for missing or invalid information; and flags urgent orders to help hotel staff prioritise them.
+   - Status: Local workflow prototype (no public project link yet).
+
+## Chapter 03 — Campus Coders & Growing Together
+- Founded and manages **Campus Coders** at DG Ruparel College after noticing there was no coding club; personally approached seniors and friends to start it.
+- Grew from 30+ members to approximately 85 members at its peak (current active group: ~10–15 first-year students).
+- Helps students learn programming, forms hackathon teams, manages Discord/WhatsApp communication, shares beginner-friendly YouTube resources and personal GitHub repositories, connects students, and helps solve problems.
+- Community announcement: https://lnkd.in/p/dvw9PXru
+
+## Chapter 04 — Skills, Goals & Internship Availability
+- **Technical Skills:** Python (Good), C (Intermediate), HTML (Good), MySQL (Good), VS Code (Working), Git commands (Beginner), GitHub (Working), Canva (Working–Strong), Adobe Express (Working), Microsoft PowerPoint (Strong), n8n (currently learning). Practical experience with ChatGPT, Google Gemini, and OpenAI Codex.
+- **Strongest Soft Skills:** Teamwork and collaboration, leadership, community management, communication, public speaking, creativity and sketching, independent learning, explaining technical concepts.
+- **Career Directions:** Python Developer (1st priority), Graphic Designer (2nd priority), exploring Software & Full-Stack Development.
+- **3–5 Year Vision:** Become a skilled Python/software developer, gain experience at a good technology company, explore starting a startup, start a tech Instagram page, and build a reputation as a tech educator, community builder, and skilled developer.
+- **Aspirational Companies (MANGOS):** Meta, Anthropic, NVIDIA, Google, OpenAI, SpaceX.
+- **Internship Availability:** Available immediately alongside college for internships or part-time roles; preferred 6-month duration (~15 hrs/week; job-search availability ~4–5 hrs/week); preferred minimum stipend ₹5,000/month; open to remote, hybrid, or on-site opportunities across India while considering family comfort and safety.

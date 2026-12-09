@@ -1,0 +1,210 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #030303;
+  --surface: #0b0b0b;
+  --ink: #f1eee8;
+  --muted: #aaa9a4;
+  --accent: #ff8c59;
+  --line: rgba(204, 220, 245, 0.14);
+  --gutter: clamp(24px, 5vw, 88px);
+}
+
+@theme {
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Instrument Serif", ui-serif, Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    background-color: var(--bg);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    scroll-behavior: auto;
+    scroll-padding-top: 100px;
+  }
+
+  body {
+    background-color: var(--bg);
+    color: var(--ink);
+    margin: 0;
+  }
+
+  em.accent-serif {
+    font-family: var(--font-serif);
+    font-style: italic;
+    color: var(--accent);
+    font-weight: 400;
+  }
+
+  .font-mono {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Ultra-minimal architectural guide (fewer grid lines, soft vertical fade) */
+.hero-grid {
+  position: absolute;
+  inset: 104px var(--gutter) 0;
+  pointer-events: none;
+  border-left: 1px solid rgba(204, 220, 245, 0.04);
+  background-image: linear-gradient(
+    to bottom,
+    transparent 0%,
+    rgba(204, 220, 245, 0.05) 35%,
+    transparent 88%
+  );
+  background-size: 1px 100%;
+  background-position: 50% 0;
+  background-repeat: no-repeat;
+}
+
+/* Scroll-reactive ambient gradient wash driven by --scroll-p (0 -> 1) */
+.scroll-ambient-glow {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  opacity: 0.9;
+  background:
+    radial-gradient(
+      62vw 48vh at calc(18% + var(--scroll-p, 0) * 62%) calc(22% + var(--scroll-p, 0) * 55%),
+      rgba(255, 140, 89, 0.085),
+      transparent 68%
+    ),
+    radial-gradient(
+      55vw 50vh at calc(82% - var(--scroll-p, 0) * 58%) calc(78% - var(--scroll-p, 0) * 45%),
+      rgba(79, 70, 229, 0.085),
+      transparent 70%
+    );
+  transition: background-position 0.15s linear;
+}
+
+/* Subtle horizontal scroll-line gradient */
+.scroll-line {
+  width: 1px;
+  height: 32px;
+  background: linear-gradient(transparent, #ff8c59, #f59e0b);
+  display: inline-block;
+  transition: height 0.25s ease;
+}
+
+a:hover .scroll-line,
+button:hover .scroll-line {
+  height: 40px;
+}
+
+/* Text-link hover gradient underline + smooth arrow glide */
+.editorial-link {
+  position: relative;
+  border-bottom: 1px solid rgba(204, 220, 245, 0.2);
+  padding-bottom: 7px;
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 13px;
+  transition: color 0.25s ease, gap 0.25s ease, border-color 0.25s ease;
+}
+
+.editorial-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -1px;
+  width: 100%;
+  height: 1.5px;
+  background: linear-gradient(90deg, #ff8c59 0%, #f59e0b 55%, #6366f1 100%);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.editorial-link svg,
+.editorial-link .arrow-glyph {
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), color 0.25s ease;
+}
+
+.editorial-link:hover {
+  color: #ff9f70;
+  border-color: transparent;
+  gap: 24px;
+}
+
+.editorial-link:hover::after {
+  transform: scaleX(1);
+}
+
+.editorial-link:hover svg,
+.editorial-link:hover .arrow-glyph {
+  transform: translate(3px, -3px);
+  color: #ff8c59;
+}
+
+/* Gradient hover pill buttons with arrow shift */
+.gradient-arrow-btn {
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.3s ease, color 0.25s ease;
+}
+
+.gradient-arrow-btn::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(120deg, #ff8c59 0%, #f59e0b 55%, #6366f1 100%);
+  opacity: 0;
+  transition: opacity 0.28s ease;
+  z-index: 0;
+}
+
+.gradient-arrow-btn > * {
+  position: relative;
+  z-index: 1;
+}
+
+.gradient-arrow-btn svg {
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.gradient-arrow-btn:hover {
+  transform: translateY(-2px);
+  border-color: rgba(255, 140, 89, 0.75);
+  box-shadow: 0 10px 28px -10px rgba(255, 140, 89, 0.45);
+  color: #030303;
+}
+
+.gradient-arrow-btn:hover::before {
+  opacity: 1;
+}
+
+/* Subtle metallic silver text clip on hero title */
+.hero-title-ink {
+  background: linear-gradient(180deg, #ffffff 0%, #c8c6c0 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #030303;
+}
+::-webkit-scrollbar-thumb {
+  background: #2c2c2c;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #ff8c59, #6366f1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
